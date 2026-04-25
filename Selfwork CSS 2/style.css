@@ -1,0 +1,89 @@
+*{
+    font-family: "Nunito", sans-serif;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+h2{
+    color: #a21242;
+}
+
+.flexbox{
+    display: flex;
+    /* min-height: 100vh;
+    justify-content: space-around;
+    align-items: start; */
+    width: 60%;
+
+}
+
+.contain-box{
+    display: flex;
+    flex-direction: column;
+    width: 30vw;
+    height: 100vh;
+    justify-content: space-around;
+    align-items: center;
+}
+
+article img{
+    width: 100%;
+}
+
+.backg{
+    height: 100vh;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(171, 21, 41, 0.5)), url(./image/image1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.image{
+    background-color: black;
+}
+
+.image li{
+    list-style: none;
+    padding: 0px 20px;
+}
+
+li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.image ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    margin: 0px;
+}
+
+.change:hover{
+    background-color: rgb(150, 26, 174);
+    transition: 0.5s;
+}
+
+.aside-flex{
+    background-color: rgb(214, 217, 16);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 20vh;
+}
+
+main{
+    display: flex;
+}
+
+.image li:hover{
+    border-bottom: 2px solid white;
+    transition: 0.5s;
+}
